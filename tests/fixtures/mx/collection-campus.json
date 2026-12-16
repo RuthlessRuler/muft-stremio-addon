@@ -1,0 +1,25 @@
+{
+ "id": "ee5f8ba6d087fc47627c1bb41bd9916d",
+ "title": "Campus Diaries",
+ "releaseDate": "2022-01-06T18:30:00.000Z",
+ "contributors": [],
+ "tabs": [
+  {
+   "type": "tvshowepisodes",
+   "containers": [
+    {
+     "type": "season",
+     "id": "de7386ee6e088b2a790d9318a84b0650",
+     "title": "Season 2",
+     "sequence": 2
+    },
+    {
+     "type": "season",
+     "id": "d87f88b3071b569d780e0339616c9343",
+     "title": "Season 1",
+     "sequence": 1
+    }
+   ]
+  }
+ ]
+}

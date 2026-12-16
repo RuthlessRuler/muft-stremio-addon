@@ -1,0 +1,19 @@
+{
+ "id": 155056,
+ "name": "Campus Diaries",
+ "original_name": "Campus Diaries",
+ "first_air_date": "2022-01-07",
+ "episode_run_time": [],
+ "created_by": [],
+ "aggregate_credits": {
+  "cast": [{ "name": "Harsh Beniwal" }, { "name": "Saloni Gaur" }, { "name": "Abhinav Sharma" }],
+  "crew": [{ "name": "Prem Mistry", "jobs": [{ "job": "Director" }] }, { "name": "Someone", "jobs": [{ "job": "Writer" }] }]
+ },
+ "external_ids": { "imdb_id": "tt15295490" },
+ "alternative_titles": { "results": [] },
+ "seasons": [
+  { "season_number": 0, "episode_count": 3 },
+  { "season_number": 1, "episode_count": 12 },
+  { "season_number": 2, "episode_count": 10 }
+ ]
+}

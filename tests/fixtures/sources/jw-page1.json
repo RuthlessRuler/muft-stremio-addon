@@ -1,0 +1,55 @@
+{
+ "data": {
+  "popularTitles": {
+   "totalCount": 993,
+   "pageInfo": {
+    "hasNextPage": true,
+    "endCursor": "Mg=="
+   },
+   "edges": [
+    {
+     "node": {
+      "objectType": "SHOW",
+      "content": {
+       "title": "Campus Diaries",
+       "originalReleaseYear": 2022,
+       "externalIds": {
+        "imdbId": "tt15295490",
+        "tmdbId": "155056"
+       }
+      },
+      "offers": [
+       {
+        "standardWebURL": "https://www.mxplayer.in/show/watch-campus-diaries/season-1/episode-1-online-c7c453176a1e80e235ad7eb5ca1a3a1b"
+       },
+       {
+        "standardWebURL": "https://www.mxplayer.in/show/watch-campus-diaries/season-1/episode-1-online-c7c453176a1e80e235ad7eb5ca1a3a1b"
+       }
+      ]
+     }
+    },
+    {
+     "node": {
+      "objectType": "SHOW",
+      "content": {
+       "title": "Broken But Beautiful",
+       "originalReleaseYear": 2018,
+       "externalIds": {
+        "imdbId": "tt8317568",
+        "tmdbId": "84454"
+       }
+      },
+      "offers": [
+       {
+        "standardWebURL": "https://www.mxplayer.in"
+       },
+       {
+        "standardWebURL": "https://www.mxplayer.in"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "muft",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsx src/build.ts",
+    "probe": "tsx scripts/probe.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "render": "tsx src/render.ts"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "undici": "^8.14.1"
+  }
+}

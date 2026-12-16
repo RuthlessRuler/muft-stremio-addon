@@ -1,0 +1,1605 @@
+{
+ "items": [
+  {
+   "id": "af9253e77227d4cf1259a4604ff227dc",
+   "type": "episode",
+   "title": "The Reunion",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 3096,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/1fa01b3507838d346b6a40c8d6d2b115152c48a8a3b5da02da1c792813725751/4/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/1fa01b3507838d346b6a40c8d6d2b115152c48a8a3b5da02da1c792813725751/4/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 1
+  },
+  {
+   "id": "6ee8a2481a69d5cd17aa1cda1b96b28b",
+   "type": "episode",
+   "title": "Denial",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2380,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/fbfac0c6f98d0c4dee9f1d8cbb70e57a0d2560ed891dd0b209689e6303468c13/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/fbfac0c6f98d0c4dee9f1d8cbb70e57a0d2560ed891dd0b209689e6303468c13/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 2
+  },
+  {
+   "id": "f4efc9e8a3ced63c96eab02ce35c9ad3",
+   "type": "episode",
+   "title": "The Day After",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2270,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/680857461e9cc778df5ae686d856acbbd54af26e9da7a6135b282c8bcfefd963/1/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/680857461e9cc778df5ae686d856acbbd54af26e9da7a6135b282c8bcfefd963/1/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 3
+  },
+  {
+   "id": "1106a50921a96acc26a5ad24e90301d4",
+   "type": "episode",
+   "title": "Make A Wish",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2129,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/b5f1d1977c276008cff01a1e7efda3c0dc7c5b4a536b815149d44625c3871eba/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/b5f1d1977c276008cff01a1e7efda3c0dc7c5b4a536b815149d44625c3871eba/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 4
+  },
+  {
+   "id": "f752df50206bf5472b5fe5ad0a6b6f72",
+   "type": "episode",
+   "title": "Choices",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2606,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/363d698b40796a32cbfd68c0f228a020295e3ba3af01260626c330ab0c4b90cb/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/363d698b40796a32cbfd68c0f228a020295e3ba3af01260626c330ab0c4b90cb/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 5
+  },
+  {
+   "id": "84ede9a368c4872adf35d49d361d15b5",
+   "type": "episode",
+   "title": "The Test",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2314,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/0020e6991562a6694feaa76e43cfad85b313e952e2d1cded5d4e75055122f6f4/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/0020e6991562a6694feaa76e43cfad85b313e952e2d1cded5d4e75055122f6f4/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 6
+  },
+  {
+   "id": "9422d41646f49598634f661c15b0abea",
+   "type": "episode",
+   "title": "Irriversible",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2567,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/b61353febf99812e7471e1f4e921e04ad4579a5e062f9c088028a8a0a6d20f40/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/b61353febf99812e7471e1f4e921e04ad4579a5e062f9c088028a8a0a6d20f40/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 7
+  },
+  {
+   "id": "018d266b8ff96944ebb1abda0a225755",
+   "type": "episode",
+   "title": "All Is Lost",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2013,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/d22358deaa232edc88e2b75c2922f88643ccd1e228fe30793260d878073f4096/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/d22358deaa232edc88e2b75c2922f88643ccd1e228fe30793260d878073f4096/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 8
+  },
+  {
+   "id": "111496a5b0766fb7eeddcfd316335be2",
+   "type": "episode",
+   "title": "Closure",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2415,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/f0f60bb10d395cdc54ec755b0d1a4fe8a6b006e8ceb14375426b3dc5cd1a6ab9/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/f0f60bb10d395cdc54ec755b0d1a4fe8a6b006e8ceb14375426b3dc5cd1a6ab9/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 9
+  },
+  {
+   "id": "f09d497b585041c45b94a675dce17ca0",
+   "type": "episode",
+   "title": "Black Day",
+   "releaseDate": "2026-11-17T18:30:00.000Z",
+   "duration": 2704,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "630b11cf580c940c702393f81cb18df5",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/630b11cf580c940c702393f81cb18df5/none/1x1/208x208/test_pic1641475045074.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Ritvik Sahore",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "4a0b7d9ccaf21ce5387610b308a14dcb",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/4a0b7d9ccaf21ce5387610b308a14dcb/none/1x1/208x208/test_pic1580248387878.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhinav Sharma",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "ed093d17f597143a02fd81c81d28438b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/ed093d17f597143a02fd81c81d28438b/none/1x1/208x208/test_pic1603692548018.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Srishti Ganguly Rindani",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "b66745d6a0c47134d8a7a0c92dfae27d",
+     "imageInfo": []
+    },
+    {
+     "name": "Salonie Patel",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "679e9ebec6acbefbccf3ba9dda23b82b",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/679e9ebec6acbefbccf3ba9dda23b82b/none/1x1/208x208/test_pic1641475185024.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Saloni Gaur",
+     "role": null,
+     "type": "actor",
+     "webUrl": null,
+     "id": "e4588e8696d19e3866430430feee9746",
+     "imageInfo": [
+      {
+       "density": "2x",
+       "width": 208,
+       "type": "square",
+       "url": "pic/e4588e8696d19e3866430430feee9746/none/1x1/208x208/test_pic1641475239430.jpg",
+       "height": 208
+      }
+     ]
+    },
+    {
+     "name": "Abhishek Yadav",
+     "role": null,
+     "type": "director",
+     "webUrl": null,
+     "id": "8272862ea44d4b7706be8398f3b0a0a3",
+     "imageInfo": null
+    }
+   ],
+   "publisher": {
+    "imageInfo": [
+     {
+      "density": "2x",
+      "width": 640,
+      "type": "bigpic",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/16x9/640x360/test_pic1579118497378.jpg",
+      "height": 360
+     },
+     {
+      "density": "2x",
+      "width": 208,
+      "type": "square",
+      "url": "pic/a636b2760ee3d8b6e92b5938561c0094/en/1x1/208x208/test_pic1550557598067.jpg",
+      "height": 208
+     }
+    ],
+    "name": "MX Originals",
+    "videoCount": 1248,
+    "subscriptionsCount": 2102889,
+    "subscribed": false,
+    "id": "a636b2760ee3d8b6e92b5938561c0094",
+    "image": {
+     "16x9": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1579118497378.jpg",
+     "2x3": null,
+     "1x1": "/media/images/a636b2760ee3d8b6e92b5938561c0094/test_pic1550557598067.jpg",
+     "18x14": null,
+     "40x13": null,
+     "9x16": null,
+     "13x15": null,
+     "2x1": null,
+     "9x19": null
+    },
+    "webUrl": null,
+    "isSubscribed": false
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/eebd2cda9e3c52809329c67d7cc97e69649cd4abb6e596457882646140ba0bdf/2/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/eebd2cda9e3c52809329c67d7cc97e69649cd4abb6e596457882646140ba0bdf/2/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 10
+  }
+ ],
+ "next": "finalId=f09d497b585041c45b94a675dce17ca0&pageDirection=1"
+}

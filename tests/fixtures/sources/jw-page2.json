@@ -1,0 +1,55 @@
+{
+ "data": {
+  "popularTitles": {
+   "totalCount": 993,
+   "pageInfo": {
+    "hasNextPage": false,
+    "endCursor": "NA=="
+   },
+   "edges": [
+    {
+     "node": {
+      "objectType": "SHOW",
+      "content": {
+       "title": "Jujutsu Kaisen",
+       "originalReleaseYear": 2020,
+       "externalIds": {
+        "imdbId": "tt12343534",
+        "tmdbId": "95479"
+       }
+      },
+      "offers": [
+       {
+        "standardWebURL": "https://www.mxplayer.in"
+       },
+       {
+        "standardWebURL": "https://www.mxplayer.in"
+       }
+      ]
+     }
+    },
+    {
+     "node": {
+      "objectType": "SHOW",
+      "content": {
+       "title": "Kimetsu no Yaiba",
+       "originalReleaseYear": 2019,
+       "externalIds": {
+        "imdbId": "tt9335498",
+        "tmdbId": "85937"
+       }
+      },
+      "offers": [
+       {
+        "standardWebURL": "https://www.mxplayer.in/show/watch-demon-slayer/season-1/demon-slayer-ep-1-online-90ad8b665e5b489c655c0a781017f00f"
+       },
+       {
+        "standardWebURL": "https://www.mxplayer.in/show/watch-demon-slayer/season-1/demon-slayer-ep-1-online-90ad8b665e5b489c655c0a781017f00f"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

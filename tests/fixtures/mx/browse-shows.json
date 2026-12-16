@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "ee5f8ba6d087fc47627c1bb41bd9916d",
+   "type": "tvshow",
+   "title": "Campus Diaries",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 0,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [],
+   "publisher": {
+    "name": "MX Originals"
+   },
+   "webUrl": "/show/watch-campus-diaries-series-online-ee5f8ba6d087fc47627c1bb41bd9916d",
+   "stream": null,
+   "sequence": 0,
+   "childCount": 2,
+   "videoCount": 22
+  }
+ ],
+ "next": null,
+ "totalCount": 1
+}

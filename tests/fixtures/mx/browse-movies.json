@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "id": "5cdf364f618524cf8b5170f897ff84ee",
+   "type": "movie",
+   "title": "Section 375",
+   "releaseDate": "2019-09-12T18:30:00.000Z",
+   "duration": 7393,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Akshaye Khanna",
+     "type": "actor"
+    },
+    {
+     "name": "Richa Chadha",
+     "type": "actor"
+    },
+    {
+     "name": "Meera Chopra",
+     "type": "actor"
+    },
+    {
+     "name": "Ajay Bahl",
+     "type": "director"
+    }
+   ],
+   "publisher": {
+    "name": "T-Series"
+   },
+   "webUrl": "/movie/watch-section-375-movie-online-5cdf364f618524cf8b5170f897ff84ee",
+   "stream": {
+    "hls": null,
+    "dash": null,
+    "drmProtect": false,
+    "provider": "thirdParty",
+    "thirdParty": {
+     "hlsUrl": "https://d3sgzbosmwirao.cloudfront.net/video/d237883f8d15bd33fb24bc4b64952b2381f2ebf0ff7681bea108c0ec0606f0cc/2/hls/h264_high.m3u8",
+     "dashUrl": "https://d3sgzbosmwirao.cloudfront.net/video/d237883f8d15bd33fb24bc4b64952b2381f2ebf0ff7681bea108c0ec0606f0cc/2/dash/h264_high.mpd",
+     "validUntil": null,
+     "name": "prime"
+    }
+   },
+   "sequence": 0
+  },
+  {
+   "id": "cc1f9610b1cc638cf9b60f305ee1b4d6",
+   "type": "movie",
+   "title": "Jailer",
+   "releaseDate": "2023-08-09T18:30:00.000Z",
+   "duration": 9846,
+   "languages": [
+    "Hindi",
+    "Tamil",
+    "Telugu",
+    "Kannada",
+    "Malayalam"
+   ],
+   "contributors": [
+    {
+     "name": "Rajinikanth",
+     "type": "actor"
+    },
+    {
+     "name": "Ramya Krishnan",
+     "type": "actor"
+    },
+    {
+     "name": "Vinayakan",
+     "type": "actor"
+    },
+    {
+     "name": "Vasanth Ravi",
+     "type": "actor"
+    },
+    {
+     "name": "Yogi Babu",
+     "type": "actor"
+    },
+    {
+     "name": "Mohanlal",
+     "type": "actor"
+    }
+   ],
+   "publisher": {
+    "name": "Sun Pictures"
+   },
+   "webUrl": "",
+   "stream": {
+    "hls": {
+     "high": "video/d213b64bb52693c294545ff1fba4e2a385935f03037ca3c6159747c89003786c/5/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/d213b64bb52693c294545ff1fba4e2a385935f03037ca3c6159747c89003786c/5/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 0
+  }
+ ],
+ "next": null,
+ "totalCount": 2
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muft — free Indian films and series for Stremio and Nuvio</title>
+  <meta name="description" content="A Stremio and Nuvio addon that plays the free, ad-supported catalog of MX Player: Hindi originals, South Indian films, and more.">
+  <meta name="theme-color" content="#0F2E33">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try { var t = localStorage.getItem("muft-theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#search">Skip to title search</a>
+
+  <header class="masthead wrap">
+    <a class="wordmark" href="./" aria-label="Muft home">Muft</a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Desi streams, free.</h1>
+      <p class="lede">Indian films and series from MX Player's free catalog, playing right inside Stremio and Nuvio. No account, no subscription, and no ads in the stream.</p>
+
+      <div class="ticket" role="group" aria-label="Install the addon">
+        <div class="ticket-main">
+          <p class="ticket-title">Add Muft to your app</p>
+
+          <div class="ticket-actions">
+            <a class="btn btn-solid" id="open-stremio" href="#">Install in Stremio</a>
+            <a class="btn btn-line" id="open-web" href="#" target="_blank" rel="noopener">Install in Stremio Web</a>
+          </div>
+
+          <label class="link-label" for="manifest-url">For Nuvio, or any app that asks for an addon link</label>
+          <div class="link-row">
+            <input id="manifest-url" class="link-field" type="text" readonly spellcheck="false">
+            <button class="btn btn-solid" id="copy-link" type="button">Copy link</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="ticket-stub" aria-label="Catalog size">
+          <p class="stub-admit">Admit everyone</p>
+          <dl class="stub-counts">
+            <div><dt>Films</dt><dd id="count-films">–</dd></div>
+            <div><dt>Series</dt><dd id="count-series">–</dd></div>
+          </dl>
+          <p class="stub-updated"><span id="ready"></span><span id="updated">Checking the latest list…</span></p>
+          <span class="stamp" aria-hidden="true">Copied</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="finder wrap" id="search" aria-labelledby="finder-title">
+      <h2 id="finder-title">Is it on Muft?</h2>
+      <p class="section-lede">Search MX Player's free catalog. Titles marked “Coming soon” are on MX Player but not linked to their IMDb or TMDB entry yet, so they won't show up in your app until they are. The list refreshes every week.</p>
+
+      <div class="finder-controls">
+        <label class="visually-hidden" for="q">Search by title</label>
+        <input id="q" class="search" type="search" placeholder="Try “Campus Diaries” or “Bigil”" autocomplete="off">
+
+        <div class="filters">
+          <div class="segmented" role="radiogroup" aria-label="Show">
+            <button type="button" role="radio" aria-checked="true" data-kind="">All</button>
+            <button type="button" role="radio" aria-checked="false" data-kind="m">Films</button>
+            <button type="button" role="radio" aria-checked="false" data-kind="s">Series</button>
+          </div>
+          <label class="visually-hidden" for="lang">Language</label>
+          <select id="lang" class="lang">
+            <option value="">Any language</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+      <ul class="results" id="results"></ul>
+      <button class="btn btn-quiet more" id="more" type="button" hidden>Show more</button>
+    </section>
+
+    <section class="howto wrap" aria-labelledby="howto-title">
+      <h2 id="howto-title">Installing by hand</h2>
+      <div class="howto-cols">
+        <div>
+          <h3>Stremio</h3>
+          <ol>
+            <li>Copy the addon link above.</li>
+            <li>Open Stremio and go to <b>Addons</b>.</li>
+            <li>Paste the link into the search box and choose <b>Install</b>.</li>
+          </ol>
+        </div>
+        <div>
+          <h3>Nuvio</h3>
+          <ol>
+            <li>Copy the addon link above.</li>
+            <li>Open <b>Settings</b>, then <b>Addons</b>, then <b>Add addon</b>.</li>
+            <li>Paste the link and choose <b>Install addon</b>.</li>
+          </ol>
+        </div>
+      </div>
+      <p class="section-note">Then open any film or episode. If Muft has it, you'll see a stream labelled <b>MX Player</b> with its language and quality.</p>
+    </section>
+
+    <section class="faq wrap" aria-labelledby="faq-title">
+      <h2 id="faq-title">Good to know</h2>
+
+      <details>
+        <summary>Where does the video come from?</summary>
+        <p>Straight from MX Player's own servers, from the part of their catalog that is free to watch. Muft only publishes a weekly list that tells your app which MX Player video matches which film or episode. No video passes through Muft.</p>
+      </details>
+      <details>
+        <summary>Why can't I find a title?</summary>
+        <p>Three usual reasons: MX Player doesn't have it; it is protected against playback outside MX Player's own app (some recent cinema releases are); or it hasn't been matched to its IMDb or TMDB entry yet. Matches are checked against the release year, director, cast and runtime, so a title is left out rather than guessed.</p>
+      </details>
+      <details>
+        <summary>What quality should I expect?</summary>
+        <p>Pick 1080p, 720p or 480p for each title, and it stays at that quality instead of changing with your connection. A few titles only come in 480p. Many have English subtitles. Some films carry several languages in one stream; switch them from your player's audio menu. Dubbed versions that are a different cut appear as separate streams.</p>
+      </details>
+      <details>
+        <summary>Does it work outside India?</summary>
+        <p>It hasn't been tested outside India yet. If streams don't start for you abroad, that's the likely reason.</p>
+      </details>
+      <details>
+        <summary>Who runs this?</summary>
+        <p>An independent hobby project. It is not affiliated with, endorsed by, or connected to MX Player or Amazon. All titles and trademarks belong to their owners.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p>Muft is an independent, unofficial project. It is not affiliated with, endorsed by or sponsored by MX Player, Amazon or Amazon MX Player. All titles, names and trademarks belong to their respective owners.</p>
+    <p>Muft hosts no video. It only publishes a list that tells your app which MX Player video matches which film or episode; playback comes directly from MX Player's servers.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

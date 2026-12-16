@@ -1,0 +1,63 @@
+name: Weekly build
+
+# Scrape MX, match titles, check the result, commit data/ back to main, then deploy the site.
+# A failed build commits and deploys nothing, so the live site stays on the last good data.
+
+on:
+  schedule:
+    - cron: "30 0 * * 1" # Mondays 06:00 IST
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-build
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      # MX's API blocks GitHub's runners; its requests go through this Indian proxy (see README).
+      MUFT_MX_PROXY: ${{ secrets.MUFT_MX_PROXY }}
+      # The live site: the build refuses to publish if the catalog shrinks sharply against it.
+      MUFT_SITE_URL: ${{ vars.MUFT_SITE_URL }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      # data/catalog.json (committed) holds the last scrape: unchanged shows and playlists are reused
+      # instead of re-scraped. It lives in git rather than the Actions cache, which drops entries
+      # unused for 7 days, i.e. between weekly builds.
+      - run: npm run build
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog.json data/mapping.json data/episodes.json data/attempts.json
+          git diff --cached --quiet || (git commit -m "chore: weekly data update" && git push)
+
+      - name: Keep reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: reports
+          path: reports/
+          if-no-files-found: ignore
+
+  deploy:
+    needs: build
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

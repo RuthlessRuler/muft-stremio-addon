@@ -1,0 +1,16 @@
+name: Probe MX access
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run probe
+        env:
+          MUFT_MX_PROXY: ${{ secrets.MUFT_MX_PROXY }}

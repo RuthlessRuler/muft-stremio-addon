@@ -1,0 +1,565 @@
+{
+ "items": [
+  {
+   "id": "c7c453176a1e80e235ad7eb5ca1a3a1b",
+   "type": "episode",
+   "title": "Episode 1",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2311,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-1-online-c7c453176a1e80e235ad7eb5ca1a3a1b",
+   "stream": {
+    "hls": {
+     "high": "video/eed29d395b77822d3da17aa656b54738d74dcb41f9a0b83a372a1fe38bd4933f/6/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/eed29d395b77822d3da17aa656b54738d74dcb41f9a0b83a372a1fe38bd4933f/6/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 1
+  },
+  {
+   "id": "e5a899b3457c2907e0d39f3f4794b35f",
+   "type": "episode",
+   "title": "Episode 2",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2609,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-2-online-e5a899b3457c2907e0d39f3f4794b35f",
+   "stream": {
+    "hls": {
+     "high": "video/edbc4c5f406f538499354b0821189af9/4/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/edbc4c5f406f538499354b0821189af9/4/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 2
+  },
+  {
+   "id": "7cff8331f9166b6a1de6638ddf4c71ac",
+   "type": "episode",
+   "title": "Episode 3",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2475,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-3-online-7cff8331f9166b6a1de6638ddf4c71ac",
+   "stream": {
+    "hls": {
+     "high": "video/7809febe42c1da66c5d7b4b209babcac/4/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/7809febe42c1da66c5d7b4b209babcac/4/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 3
+  },
+  {
+   "id": "f508b32ffa05960a64a9bd3522702585",
+   "type": "episode",
+   "title": "Episode 4",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2825,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-4-online-f508b32ffa05960a64a9bd3522702585",
+   "stream": {
+    "hls": {
+     "high": "video/0df9e9a8cb8bfe7d0b2331724c345c2a/6/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/0df9e9a8cb8bfe7d0b2331724c345c2a/6/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 4
+  },
+  {
+   "id": "7db376ae92cf61511672db2755b033c8",
+   "type": "episode",
+   "title": "Episode 5",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2168,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-5-online-7db376ae92cf61511672db2755b033c8",
+   "stream": {
+    "hls": {
+     "high": "video/60213d0ee9e145477d3c77d1fe2001f32e0349c959232e1b612ef3569e21b3c8/6/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/60213d0ee9e145477d3c77d1fe2001f32e0349c959232e1b612ef3569e21b3c8/6/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 5
+  },
+  {
+   "id": "5688674c4c24cf5eb21e4631b1bef257",
+   "type": "episode",
+   "title": "Episode 6",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 1574,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-6-online-5688674c4c24cf5eb21e4631b1bef257",
+   "stream": {
+    "hls": {
+     "high": "video/202f907802d9218608060ddd206f47f0308fcc7fc201a6a9586cd4271118d835/4/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/202f907802d9218608060ddd206f47f0308fcc7fc201a6a9586cd4271118d835/4/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 6
+  },
+  {
+   "id": "bd84ef3b737c3dc48d2efbe0338506a2",
+   "type": "episode",
+   "title": "Episode 7",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2582,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-7-online-bd84ef3b737c3dc48d2efbe0338506a2",
+   "stream": {
+    "hls": {
+     "high": "video/453c7800c43cbd9eed447479efda53ae1457d13222de53d3e73574c8aa050387/6/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/453c7800c43cbd9eed447479efda53ae1457d13222de53d3e73574c8aa050387/6/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 7
+  },
+  {
+   "id": "f6d94e0515b5c012ba66ed62ff3111b7",
+   "type": "episode",
+   "title": "Episode 8",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2222,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-8-online-f6d94e0515b5c012ba66ed62ff3111b7",
+   "stream": {
+    "hls": {
+     "high": "video/43385766a96b84813363dbde17f78a9dc95d745480b8b90ffd74059a13f15936/5/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/43385766a96b84813363dbde17f78a9dc95d745480b8b90ffd74059a13f15936/5/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 8
+  },
+  {
+   "id": "b21388187da1131e218c8bc693def9e1",
+   "type": "episode",
+   "title": "Episode 9",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2998,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-9-online-b21388187da1131e218c8bc693def9e1",
+   "stream": {
+    "hls": {
+     "high": "video/27e066558d8aa5cb67cc4bd0cbca83c2/9/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/27e066558d8aa5cb67cc4bd0cbca83c2/9/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 9
+  },
+  {
+   "id": "cb720e7a176e767de9094d12131220b3",
+   "type": "episode",
+   "title": "Episode 10",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2052,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    },
+    {
+     "name": "Prem Mistry",
+     "type": "director"
+    }
+   ],
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-10-online-cb720e7a176e767de9094d12131220b3",
+   "stream": {
+    "hls": {
+     "high": "video/6ec61f28d0f78ea378532a7c9ab09ec1/7/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/6ec61f28d0f78ea378532a7c9ab09ec1/7/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 10
+  }
+ ],
+ "next": "finalId=cb720e7a176e767de9094d12131220b3&pageDirection=1"
+}

@@ -1,0 +1,3745 @@
+[
+ {
+  "mxId": "d2119de990881c274142fdfdeff980c6",
+  "title": "Naag Bhoomi",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1097021,
+    "title": "Irumban",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 984631,
+    "title": "Coffee With Kadhal",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 993237,
+    "title": "Bouma",
+    "year": 2009,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1005751,
+    "title": "Kettavanu Per Edutha Nallavanda",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 280084,
+    "title": "Tamizhuku En Ondrai Azhuthavum",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Naag Bhoomi",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "e3be2d73ed6c7b18c496bffb1f47d4f1",
+  "title": "Gadayuddha",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1076886,
+    "title": "Dil Pasand",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1098064,
+    "title": "Love Birds",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1030157,
+    "title": "Kranti",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1100062,
+    "title": "Naanu Mattu Varalakshmi",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1102689,
+    "title": "Mahanubhavaru",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Gadayuddha",
+  "mxYear": 2023,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "0f61c0f5deaac25e83ef68e257968dbb",
+  "title": "Love Unpacked",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 879972,
+    "title": "Glitter & Doom",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 932831,
+    "title": "Parallel Man: Infinite Pursuit",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1138107,
+    "title": "Pencils vs Pixels",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 133454,
+    "title": "Super Cyclone",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 257345,
+    "title": "The Darkness",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Love Unpacked",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "93a23acdcc98775019366541cb180132",
+  "title": "Ek Aur Insaaf Ki Taqat",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 69572,
+    "title": "Mumbai Xpress",
+    "year": 2005,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 66340,
+    "title": "Virumaandi",
+    "year": 2004,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 66343,
+    "title": "Nala Damayanthi",
+    "year": 2003,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 363178,
+    "title": "Thoongaavanam",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 977408,
+    "title": "Eenadu",
+    "year": 2009,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Ek Aur Insaaf Ki Taqat",
+  "mxYear": 2018,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "4e689f51d3c9b77e9e0be5e199450f4d",
+  "title": "Inspector Bajrangi",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1042155,
+    "title": "Mangalyam",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1042573,
+    "title": "Nirbandham",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1336382,
+    "title": "Nirbandham 2",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 445960,
+    "title": "Asthamanam",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 112112,
+    "title": "Porkkalam",
+    "year": 2010,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Inspector Bajrangi",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "3ed1006126a6890e3a24246e6dd794e6",
+  "title": "Kireeta",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 282595,
+    "title": "Bhajarangi",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 224595,
+    "title": "Lifeu Ishtene",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 552963,
+    "title": "Ambi Ning Vayassaytho",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Kireeta",
+  "mxYear": 2018,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "f59127fa729dfbe33de757acdf67b43b",
+  "title": "Bhagmati Returns",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 307729,
+    "title": "Dandupalya",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": true,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 477367,
+    "title": "Dandupalya 2",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 425482,
+    "title": "Shivam",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 468799,
+    "title": "Dandupalya 3",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": true,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1734987,
+    "title": "Nannavanu",
+    "year": 2010,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Bhagmati Returns",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "09e12ed9077b6f5f77145f4b0116bbf6",
+  "title": "Zulm Ka Rakshak",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 767313,
+    "title": "ACT-1978",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1137123,
+    "title": "Geleya",
+    "year": 2007,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1183256,
+    "title": "Ziddhi",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 309159,
+    "title": "Mrugashira",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 1063822,
+    "title": "Sagar",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Zulm Ka Rakshak",
+  "mxYear": 2019,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "6db8177486a10a4f7116da2129f41579",
+  "title": "Trigger (2019)",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 610472,
+    "title": "The Trigger",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 385238,
+    "title": "Vettah",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1129969,
+    "title": "Love Is Poison",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 991679,
+    "title": "Ravi Shastry",
+    "year": 2006,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 282595,
+    "title": "Bhajarangi",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Trigger (2019)",
+  "mxYear": 2017,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "083733874ee0a2183a231933a8e37efc",
+  "title": "Raj Vishnu",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1181096,
+    "title": "Gaja",
+    "year": 2008,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 463179,
+    "title": "Brindavana",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 287986,
+    "title": "Hudugaru",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 423343,
+    "title": "Raam",
+    "year": 2009,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 729156,
+    "title": "Dandam Dashagunam: The Police",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Raj Vishnu",
+  "mxYear": 2017,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "587239bbc09edea5ea81b3f00ce25138",
+  "title": "Tapak",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 8536,
+    "title": "Hindi Mo Ako Kayang Tapakan",
+    "year": null,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 82625,
+    "title": "Home",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 39083,
+    "title": "Sasural Simar Ka",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 34319,
+    "title": "Mera Naam Karegi Roshan",
+    "year": 2010,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 205464,
+    "title": "Dr. Arora",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Tapak",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "61e2f16effdba3b2e83b5e70b9599a42",
+  "title": "Adhure Hum",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 239778,
+    "title": "Slum Golf",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": true,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 217271,
+    "title": "Aar Ya Paar",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": true,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 260497,
+    "title": "Dus June Kii Raat",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Adhure Hum",
+  "mxYear": 2025,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "b175af2f2ec138efb3d5f08014861ca5",
+  "title": "Pal Pal Dil Ke Paas",
+  "reason": "collision",
+  "candidates": [],
+  "mxTitle": "Pal Pal Dil Ke Paas",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "1d498b6303b4cfa1510aeb17856f5f35",
+  "title": "Parshuram",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 290377,
+    "title": "Parshuram – Ajker Nayok",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 312579,
+    "title": "Mr. & Mrs. Parshuram",
+    "year": 2026,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 316598,
+    "title": "Mr. Mrs. Parshuram",
+    "year": null,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 213976,
+    "title": "King's Man",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 39083,
+    "title": "Sasural Simar Ka",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Parshuram",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "635fd5286d112571662851a4bdba4e59",
+  "title": "Shri Tirupati Balaji",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 195348,
+    "title": "Dharm Yoddha Garud",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 75288,
+    "title": "Paramavatar Shri Krishna",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 74057,
+    "title": "Rangrasiya",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Shri Tirupati Balaji",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "32e545f586aaea56a470caab8938ddbc",
+  "title": "Lappad",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Lappad",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "629de70c32211cba6b6c58b1e7ae081b",
+  "title": "Chandra Dev",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 113835,
+    "title": "Brahmarakshas",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 90198,
+    "title": "Akhri Barish",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Chandra Dev",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "ad916d80e20d4d191b7e3427cba13482",
+  "title": "Mata Saraswati",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 224639,
+    "title": "Devi Adi Parashakti",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 78397,
+    "title": "Porus",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 86978,
+    "title": "Divya Drishti",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 286996,
+    "title": "Veer Hanuman - Bolo Bajrang Bali Ki Jai",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 41933,
+    "title": "Hitler Didi",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Mata Saraswati",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "d695637dd7903a738fc5c7958b3d5a8d",
+  "title": "Jai Mahalakshmi",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 87363,
+    "title": "Razia Sultan",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 58787,
+    "title": "Bigg Boss Bangla",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 245211,
+    "title": "Cabaret",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 60698,
+    "title": "Comedy Nights with Kapil",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 66465,
+    "title": "The Kapil Sharma Show",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Jai Mahalakshmi",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "4ba00c6d67cb03240a9f072e1de56088",
+  "title": "Budh Dev",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 136569,
+    "title": "Udaariyaan",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 299920,
+    "title": "Dooriyan - A Love Story",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 257530,
+    "title": "Laughter Chefs Unlimited Entertainment",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 94537,
+    "title": "MTV Hustle",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Budh Dev",
+  "mxYear": 2025,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "8c32f4853be819b8bdbc98275f64adc9",
+  "title": "Jai Jagannath",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 204916,
+    "title": "Jai Jagannath",
+    "year": null,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": true,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 60118,
+    "title": "Brave Son of India: Maharana Pratap",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 136678,
+    "title": "Vidrohi",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 233836,
+    "title": "Honey Trap Squad",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 72392,
+    "title": "Kasam - Tere Pyaar Ki",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Jai Jagannath",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "011c6719e926c0aa97b7f9b165e92f17",
+  "title": "Pay Your Way",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 102619,
+    "title": "I May Destroy You",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 85518,
+    "title": "Fear Factor: Khatron Ke Khiladi",
+    "year": 2008,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 16354,
+    "title": "Kitani Mohabbat Hai",
+    "year": 2009,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 58616,
+    "title": "Arjun",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 39390,
+    "title": "Iss Pyaar Ko Kya Naam Doon?",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Pay Your Way",
+  "mxYear": 2022,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "5017515f157a5a80d85e0e597dac9a97",
+  "title": "Bawaal-E-Wedding",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 155056,
+    "title": "Campus Diaries",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 101337,
+    "title": "Who's Your Daddy?",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 105983,
+    "title": "Bonnet Pe Charcha",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 276251,
+    "title": "Playground",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 292709,
+    "title": "Harsh Beniwal",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Bawaal-E-Wedding",
+  "mxYear": 2022,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "afbb4d30c307cec9e3751c7b2e84edc6",
+  "title": "Staying In Love",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 126527,
+    "title": "Amazon Funnies - 10 Minute Standups",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 90230,
+    "title": "Son of Abish",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 95458,
+    "title": "One Mic Stand",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 222053,
+    "title": "Behti Naak",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 99387,
+    "title": "Taj Mahal 1989",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Staying In Love",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "3960772c4d89b85cd888be62f71eb8c3",
+  "title": "Building The Future: Inside Binance Blockchain Week",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Building The Future: Inside Binance Blockchain Week",
+  "mxYear": 2025,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "58da0ab0c7a2d0863ad9603f4a78cb5b",
+  "title": "Hausla Empowered",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Hausla Empowered",
+  "mxYear": 2025,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "64da7ad9cbab826bc28946e2c15a29bf",
+  "title": "Twinfluential",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Twinfluential",
+  "mxYear": 2022,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "edecd9015279627e1a41c920f9eef61d",
+  "title": "Playground 4 All Arcade Access",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 238766,
+    "title": "Temptation Island India",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 276251,
+    "title": "Playground",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 257530,
+    "title": "Laughter Chefs Unlimited Entertainment",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 307385,
+    "title": "Aukaat Ke Bahar",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 315294,
+    "title": "Engaged",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Playground 4 All Arcade Access",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "eb42302fea4e596f18eb0444dcb823da",
+  "title": "By Invite Only",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1420,
+    "title": "New Girl",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 119934,
+    "title": "Calls",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 39958,
+    "title": "Bent",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 60622,
+    "title": "Fargo",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 60735,
+    "title": "The Flash",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "By Invite Only",
+  "mxYear": 2023,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "11f46ce36dd43c100e0ace8fc425a043",
+  "title": "1857 Kranti",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 5979,
+    "title": "Jeena Isi Ka Naam Hai",
+    "year": 2002,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 74046,
+    "title": "Nagin",
+    "year": 1998,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 334037,
+    "title": "Kavita",
+    "year": 2000,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "1857 Kranti",
+  "mxYear": 2002,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "120609792fa33bebf0f30428bba0a667",
+  "title": "Zara Si Zindagi",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 35147,
+    "title": "Kabhie Kabhie",
+    "year": 1997,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Zara Si Zindagi",
+  "mxYear": 1997,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "1d9a6801375af56707040d4206501ca8",
+  "title": "Humkadam",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 69789,
+    "title": "Chinese Bhasad",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 209324,
+    "title": "Channa Mereya",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 123793,
+    "title": "Mai Hero Boll Raha Hu",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 99508,
+    "title": "Super V",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 100732,
+    "title": "Bhaukaal",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Humkadam",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "1dc37f1935fb1560bab36186e0d73e63",
+  "title": "Kakori",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Kakori",
+  "mxYear": 2022,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "2a79f0d24a3f7a74f87cba817ef25ae1",
+  "title": "Crime Alert",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Crime Alert",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "32c036274ff3ce921b019b303403b351",
+  "title": "Baal Krishna",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 57372,
+    "title": "Young Dreams",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Baal Krishna",
+  "mxYear": 2016,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "3373ef224bc4fcf9ae420fa9bbd3ef60",
+  "title": "Tyohaar Ki Thaali",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 47343,
+    "title": "24: India",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 39314,
+    "title": "Bade Achhe Lagte Hain",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 76828,
+    "title": "Karrle Tu Bhi Mohabbat",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 93480,
+    "title": "Mission Over Mars",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 46445,
+    "title": "Haunted Nights",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   }
+  ],
+  "mxTitle": "Tyohaar Ki Thaali",
+  "mxYear": 2020,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "48c07f4d06c6a4ac8d3832b255737650",
+  "title": "Taarak Mehta Ka Ooltah Chashmah Specials",
+  "reason": "collision",
+  "candidates": [],
+  "mxTitle": "Taarak Mehta Ka Ooltah Chashmah Specials",
+  "mxYear": 2008,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "4edb9fe431912bd99ddf5bfeeed8613d",
+  "title": "Secrets Of The Missing Wife",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 281058,
+    "title": "Secrets of the Silent Witch",
+    "year": 2025,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1403,
+    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 90808,
+    "title": "Gremlins: Secrets of the Mogwai",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 63401,
+    "title": "We Bare Bears",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 112166,
+    "title": "Yasuke",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   }
+  ],
+  "mxTitle": "Secrets Of The Missing Wife",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "5563d186d546ae9f8ca330289b2138ed",
+  "title": "Spectra: Beyond The Limits For A Masterpiece",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 279596,
+    "title": "Swipe Crime",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 64513,
+    "title": "American Crime Story",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Spectra: Beyond The Limits For A Masterpiece",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "6c1aedf763c07cc8688de7b12a3f0454",
+  "title": "Janani",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 283871,
+    "title": "Swarajya Janani Jijamata",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 283796,
+    "title": "Swarajya Janani Jijamata",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 66465,
+    "title": "The Kapil Sharma Show",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 82625,
+    "title": "Home",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 82416,
+    "title": "Kuch Rang Pyaar Ke Aise Bhi",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Janani",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "6d9235418b9d8f02820b8d2df42c7990",
+  "title": "Mata Ki Mahima",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 73608,
+    "title": "King is Not Easy",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 91931,
+    "title": "Return the World to You",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Mata Ki Mahima",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "77c194b2d32d363efd414a39a7687953",
+  "title": "Birthday Gift",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 225901,
+    "title": "Kiranmala",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 219782,
+    "title": "Ponchomi",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Birthday Gift",
+  "mxYear": 2022,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "842fd759124dbade7c672e6a99081a24",
+  "title": "Dahej Dasi",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 325474,
+    "title": "Meri Durga",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 237907,
+    "title": "Chand Jalne Laga",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 94711,
+    "title": "Juzz Baatt",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 76791,
+    "title": "Naagin",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 18024,
+    "title": "Sabki Laadli Bebo",
+    "year": 2009,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Dahej Dasi",
+  "mxYear": 2024,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "849f8eb0ed09c9ddabadf37905f6325c",
+  "title": "Ditch Witch",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 132987,
+    "title": "Potluck",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 87407,
+    "title": "Made in Heaven",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 200941,
+    "title": "Modern Love Mumbai",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 44311,
+    "title": "Aasman Se Aage",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 38159,
+    "title": "Kismat",
+    "year": 2011,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Ditch Witch",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "96c254d6d13f08e62951c1aabd19308e",
+  "title": "Gayatri Mahima",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 12605,
+    "title": "Mahabharat",
+    "year": 1988,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 74046,
+    "title": "Nagin",
+    "year": 1998,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 15749,
+    "title": "Chanakya",
+    "year": 1991,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 75712,
+    "title": "Tamas",
+    "year": 1988,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 8478,
+    "title": "Shagun",
+    "year": 2001,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Gayatri Mahima",
+  "mxYear": 2003,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "a83e58f4eb31a6c247db3daa92af01df",
+  "title": "Shiddat Mohabbat Ki",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Shiddat Mohabbat Ki",
+  "mxYear": 2023,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "b97b30831781022e6d57409eda91b722",
+  "title": "Koi Jaye Toh Le Aaye",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 118302,
+    "title": "Kuch Toh Hai: Naagin Ek Naye Rang Mein",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 245736,
+    "title": "Choked",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 254546,
+    "title": "Red Light",
+    "year": 2024,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Koi Jaye Toh Le Aaye",
+  "mxYear": 2023,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "c5092aa81549a292a38432eeaa9d4533",
+  "title": "We Got You Girl",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 95458,
+    "title": "One Mic Stand",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": true,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 88300,
+    "title": "Engineering Girls",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 125010,
+    "title": "Murder Meri Jaan!",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 207391,
+    "title": "The Great Weddings of Munnes",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 105686,
+    "title": "Please Find Attached",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "We Got You Girl",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "d06ed672d943d1b3d55a6758d39a550a",
+  "title": "Meet The Contestants Rise And Fall 2",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1403,
+    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 90808,
+    "title": "Gremlins: Secrets of the Mogwai",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 63401,
+    "title": "We Bare Bears",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 112166,
+    "title": "Yasuke",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 105971,
+    "title": "Star Wars: The Bad Batch",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Meet The Contestants Rise And Fall 2",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "d4fd8dce595595faaa9220a4ea67d59a",
+  "title": "Akbar The Great",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Akbar The Great",
+  "mxYear": 1988,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "e0c238144556c09d7c0960021ebc396f",
+  "title": "Power Foods",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 114474,
+    "title": "Shrikant Bashir",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 94144,
+    "title": "The Verdict - State Vs Nanavati",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": true,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 121130,
+    "title": "Mann Kee Awaaz Pratigya 2",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 106291,
+    "title": "Pyar Ka Punch",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 105792,
+    "title": "Maid in Heaven",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Power Foods",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "e0eb5ecfdcc704de8ab62a8202e0099f",
+  "title": "The Golden Harvest",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 60550,
+    "title": "Mahabharat",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 15620,
+    "title": "Ramayan",
+    "year": 2008,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 127427,
+    "title": "Madhosh Diaries",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 216297,
+    "title": "Dil Diyaan Gallaan",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 85643,
+    "title": "Generation Gap",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "The Golden Harvest",
+  "mxYear": 2021,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "fd342d973822e03c754f4147c50fe431",
+  "title": "Unani Ki Kahaani: The Story of Holistic Healing",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 138211,
+    "title": "Rocket Boys",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 66465,
+    "title": "The Kapil Sharma Show",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 157932,
+    "title": "Eternally Confused and Eager for Love",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 90230,
+    "title": "Son of Abish",
+    "year": 2014,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 83485,
+    "title": "Smoke",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   }
+  ],
+  "mxTitle": "Unani Ki Kahaani: The Story of Holistic Healing",
+  "mxYear": 2026,
+  "at": "2026-12-01T18:11:09.152Z"
+ },
+ {
+  "mxId": "2c4fbb46122c965cf839f92e0b1b0e5e",
+  "title": "Shiva 143",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 722248,
+    "title": "Shiva 143",
+    "year": 2020,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": true,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1168536,
+    "title": "Clue: A Love Thriller",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 315712,
+    "title": "The Ode",
+    "year": 2008,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 567796,
+    "title": "Mantram",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 513326,
+    "title": "The Tangle",
+    "year": 2019,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Shiva 143",
+  "mxYear": 2020,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "198381edaf8504d922859a327dde8556",
+  "title": "Rajannana Maga",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 1055597,
+    "title": "DK",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 925811,
+    "title": "Monda",
+    "year": 2004,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 101736,
+    "title": "Jai Lava Kusa",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 629360,
+    "title": "Edegarike",
+    "year": 2012,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 418775,
+    "title": "Kiragoorina Gayyaligalu",
+    "year": 2016,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": true,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Rajannana Maga",
+  "mxYear": 2018,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "55dd6df6a6cb17bebe37242a61cec193",
+  "title": "Chitta Ve",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "Chitta Ve",
+  "mxYear": 2024,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "02430a95aff373950b7e778064600699",
+  "title": "18 Years Of Taarak Mehta Ka Ooltah Chashmah",
+  "reason": "no-match",
+  "candidates": [],
+  "mxTitle": "18 Years Of Taarak Mehta Ka Ooltah Chashmah",
+  "mxYear": 2026,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "118af9946bf18e6142ed503f6521f41f",
+  "title": "White Knight",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 125724,
+    "title": "Black Knight-White Witch",
+    "year": 2010,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 34165,
+    "title": "Knight Hunters",
+    "year": 1998,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 1403,
+    "title": "Marvel's Agents of S.H.I.E.L.D.",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 90808,
+    "title": "Gremlins: Secrets of the Mogwai",
+    "year": 2023,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": false,
+     "director": false,
+     "cast": true,
+     "runtime": false,
+     "episodes": false,
+     "leads": true
+    }
+   },
+   {
+    "tmdbId": 3172,
+    "title": "Private Practice",
+    "year": 2007,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "White Knight",
+  "mxYear": 2022,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "7be1e78a5648e2abed9d332b563dc1eb",
+  "title": "Hotspot",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 204400,
+    "title": "Hotspot",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": true,
+     "title": true,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Hotspot",
+  "mxYear": 2021,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "8bbe1867bce613161d7898ef8b7e1e74",
+  "title": "Famously Fit With Sophie",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 207625,
+    "title": "Umang",
+    "year": 2022,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 86380,
+    "title": "Kanpur Waale Khuranas",
+    "year": 2018,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 73415,
+    "title": "The Drama Company",
+    "year": 2017,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 60698,
+    "title": "Comedy Nights with Kapil",
+    "year": 2013,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 90990,
+    "title": "Comedy Nights Bachao",
+    "year": 2015,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Famously Fit With Sophie",
+  "mxYear": 2026,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "be81f5b18a63259bd19388526b146a6e",
+  "title": "Lost Recipes",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 57706,
+    "title": "Ranma ½",
+    "year": 1989,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 127480,
+    "title": "The Lost Recipe",
+    "year": 2021,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Lost Recipes",
+  "mxYear": 2019,
+  "at": "2026-12-06T16:16:09.651Z"
+ },
+ {
+  "mxId": "da70e62aee289d4662a01b105ede8674",
+  "title": "Sai Bhaktoon Ki Sachchi Kahaniyaan",
+  "reason": "no-match",
+  "candidates": [
+   {
+    "tmdbId": 18301,
+    "title": "The Discovery of India",
+    "year": 1988,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   },
+   {
+    "tmdbId": 303611,
+    "title": "Mirza Ghalib",
+    "year": 1988,
+    "checks": {
+     "type": true,
+     "year": false,
+     "title": false,
+     "director": false,
+     "cast": false,
+     "runtime": false,
+     "episodes": false,
+     "leads": false
+    }
+   }
+  ],
+  "mxTitle": "Sai Bhaktoon Ki Sachchi Kahaniyaan",
+  "mxYear": 2001,
+  "at": "2026-12-06T16:16:09.651Z"
+ }
+]

@@ -1,0 +1,115 @@
+{
+ "items": [
+  {
+   "id": "7083148854a3098182192640bb9b2798",
+   "type": "episode",
+   "title": "Episode 11",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 1800,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    }
+   ],
+   "publisher": {
+    "name": "MX Originals"
+   },
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-11-online-7083148854a3098182192640bb9b2798",
+   "stream": {
+    "hls": {
+     "high": "video/422aa3f3e117190d3cbfef69f989f625/7/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/422aa3f3e117190d3cbfef69f989f625/7/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 11
+  },
+  {
+   "id": "686035c39e6cbdc13a3db32006cfb473",
+   "type": "episode",
+   "title": "Episode 12",
+   "releaseDate": "2022-01-06T18:30:00.000Z",
+   "duration": 2841,
+   "languages": [
+    "Hindi"
+   ],
+   "contributors": [
+    {
+     "name": "Harsh Beniwal",
+     "type": "actor"
+    },
+    {
+     "name": "Srishti Ganguli Rindani",
+     "type": "actor"
+    },
+    {
+     "name": "Abhinav Sharma",
+     "type": "actor"
+    },
+    {
+     "name": "Ritvik Sahore",
+     "type": "actor"
+    },
+    {
+     "name": "Salonie Patel",
+     "type": "actor"
+    },
+    {
+     "name": "Saloni Gaur",
+     "type": "actor"
+    }
+   ],
+   "publisher": {
+    "name": "MX Originals"
+   },
+   "webUrl": "/show/watch-campus-diaries/season-1/episode-12-online-686035c39e6cbdc13a3db32006cfb473",
+   "stream": {
+    "hls": {
+     "high": "video/a88851d233f2432f2006df3391100c30faf7f1e5e382468afec1429c50ddff7f/8/hls/h264_high.m3u8",
+     "base": null,
+     "main": null
+    },
+    "dash": {
+     "high": "video/a88851d233f2432f2006df3391100c30faf7f1e5e382468afec1429c50ddff7f/8/dash/h264_high.mpd",
+     "base": null,
+     "main": null
+    },
+    "drmProtect": false,
+    "provider": "mxplay"
+   },
+   "sequence": 12
+  }
+ ],
+ "next": "finalId=686035c39e6cbdc13a3db32006cfb473&pageDirection=1"
+}
