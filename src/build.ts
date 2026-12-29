@@ -1,7 +1,7 @@
 /**
- * Weekly build: scrape MX → map titles → map episodes → write public/ and reports/ → health check
- * → save data/ (mapping, episode numbering). The scrape itself is saved to data/catalog.json right
- * away. Everything in data/ is committed, so `npm run render` can redo public/ without the network.
+ * Weekly build: scrape MX → keep titles MX took offline whose streams still play → map titles →
+ * map episodes → write public/ and reports/ → health check → save data/ (mapping, episode
+ * numbering). The scrape itself is saved to data/catalog.json before matching. Everything in data/ is committed, so `npm run render` can redo public/ without the network.
  * Exits 1 (and saves no mapping) when a guard fails.
  */
 import { randomUUID } from "node:crypto";
@@ -23,7 +23,7 @@ import { isClip, publicUrlFromEnv, readCatalog, renderPublic, writeCatalog, writ
 import { imdbSuggest } from "./sources/imdbSuggest.js";
 import { fetchJustWatchMx, type JustWatchTitle } from "./sources/justwatch.js";
 import { createTmdb, type Tmdb } from "./sources/tmdb.js";
-import type { EpisodeMap, MxTitle, ReviewEntry, TitleMapping } from "./types.js";
+import type { EpisodeMap, MxEpisode, MxTitle, MxVideo, ReviewEntry, TitleMapping } from "./types.js";
 
 export interface BuildPaths {
   publicDir: string;
@@ -58,6 +58,8 @@ export interface BuildDeps {
   random?: () => number;
   /** Where the site is served (stream URLs point at its playlists); defaults to the local server. */
   publicUrl?: string;
+  /** Keep titles MX took offline while their streams still play (default true; off for a partial scrape). */
+  keepOffline?: boolean;
 }
 
 const playable = (t: MxTitle) => (t.kind === "movie" ? Boolean(t.video && !t.video.drm) : (t.episodes ?? []).some((e) => !e.drm));
@@ -77,19 +79,23 @@ export async function runBuild(paths: BuildPaths, deps: BuildDeps) {
 
   log("scraping MX Player");
   const cache = readCatalog(paths.catalogFile);
-  const scraped = await deps.scrape(cache);
-  // Saved straight away: the scrape is valid even if matching or the health check fails later.
-  writeCatalog(paths.catalogFile, scraped);
+  // A title MX lists again is no longer offline (the scrape copies cached shows as they were).
+  const scraped = (await deps.scrape(cache)).map(({ offlineSince: _, ...t }) => t);
   // Short promos filed as movies are neither matched nor listed on the site.
   const clips = scraped.filter(isClip).length;
-  const titles = scraped.filter((t) => !isClip(t));
-  const playableCount = titles.filter(playable).length;
+  const playableCount = scraped.filter((t) => !isClip(t) && playable(t)).length;
+  // Checked on MX's own list, before offline titles are added back, so a partial scrape still fails.
   if (previous) {
     const before = previous.status.films + previous.status.series;
     if (playableCount < before * (1 - MAX_CATALOG_SHRINK)) {
       throw new Error(`Catalog shrank from ${before} to ${playableCount} titles; refusing to publish.`);
     }
   }
+  const offline = deps.keepOffline === false ? [] : await stillPlaying(cache, scraped, deps.head, buildTime);
+  if (offline.length) log(`kept ${offline.length} titles MX took offline whose streams still play`);
+  // Saved before matching: the scrape is valid even if matching or the health check fails later.
+  writeCatalog(paths.catalogFile, [...scraped, ...offline]);
+  const titles = [...scraped, ...offline].filter((t) => !isClip(t));
 
   log(`mapping ${titles.length} titles`);
   const justWatch = await deps.justWatch();
@@ -140,6 +146,7 @@ export async function runBuild(paths: BuildPaths, deps: BuildDeps) {
     mxTitles: scraped.length,
     clips,
     playableTitles: playableCount,
+    offlineKept: offline.length,
     mapped: mappings.length,
     byEvidence: {
       justwatchLink: evidence("justwatch-link"),
@@ -174,6 +181,28 @@ export async function runBuild(paths: BuildPaths, deps: BuildDeps) {
   writeEpisodes(paths.episodesFile, episodeMaps, buildTime);
   log(`done: ${addon.publishedMxIds.size} titles published, ${allReview.length} in review`);
   return { coverage, health };
+}
+
+/**
+ * Titles from the last build that MX no longer lists, kept while its CDN still serves them: a movie
+ * if its playlist answers, a series with just the episodes whose playlists answer.
+ */
+async function stillPlaying(cache: MxTitle[], scraped: MxTitle[], head: BuildDeps["head"], now: Date): Promise<MxTitle[]> {
+  const listed = new Set(scraped.map((t) => t.mxId));
+  const since = now.toISOString().slice(0, 10);
+  const plays = async (v: MxVideo) => !v.drm && (await head(CDN_BASE + v.hls)) === 200;
+  const kept: MxTitle[] = [];
+  for (const t of cache) {
+    if (listed.has(t.mxId) || isClip(t)) continue;
+    if (t.kind === "movie") {
+      if (t.video && (await plays(t.video))) kept.push({ ...t, offlineSince: t.offlineSince ?? since });
+      continue;
+    }
+    const episodes: MxEpisode[] = [];
+    for (const e of t.episodes ?? []) if (await plays(e)) episodes.push(e);
+    if (episodes.length) kept.push({ ...t, episodes, offlineSince: t.offlineSince ?? since });
+  }
+  return kept;
 }
 
 // ---------------------------------------------------------------- CLI
@@ -223,6 +252,8 @@ async function main() {
       },
       head: (u) => http.head(u),
       publicUrl: publicUrlFromEnv(process.env),
+      // A MUFT_LIMIT test scrape leaves most titles out: don't treat them as offline.
+      keepOffline: limit === undefined,
       now: () => new Date(),
       log,
     },

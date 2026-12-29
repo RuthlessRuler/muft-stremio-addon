@@ -251,6 +251,55 @@ describe("runBuild", () => {
     });
   });
 
+  describe("titles MX takes offline", () => {
+    const listed = [series("s2", "Show Two", [ep("e1", 1, 1), ep("e2", 1, 2)]), series("s3", "Odd Show", [ep("o1", 1, 1), ep("o2", 1, 2), ep("o3", 1, 3)])];
+    const saveCache = (titles: MxTitle[]) => {
+      mkdirSync(join(root, "data"), { recursive: true });
+      writeFileSync(paths.catalogFile, JSON.stringify(titles));
+    };
+    const catalog = (): MxTitle[] => JSON.parse(readFileSync(paths.catalogFile, "utf8"));
+
+    it("keeps a title MX no longer lists while its stream plays, and marks the day it went offline", async () => {
+      saveCache([movie("m1", "Film One"), ...listed]);
+      const r = await runBuild(paths, deps({ scrape: async () => listed }));
+      expect(existsSync(join(paths.publicDir, "stream/movie/tt10.json"))).toBe(true);
+      expect(catalog().find((t) => t.mxId === "m1")?.offlineSince).toBe("2026-11-30");
+      expect(r.coverage.offlineKept).toBe(1);
+    });
+
+    it("keeps the first offline date across builds", async () => {
+      saveCache([{ ...movie("m1", "Film One"), offlineSince: "2026-10-01" }, ...listed]);
+      await runBuild(paths, deps({ scrape: async () => listed }));
+      expect(catalog().find((t) => t.mxId === "m1")?.offlineSince).toBe("2026-10-01");
+    });
+
+    it("drops it once the CDN stops serving it, and keeps only the episodes that still play", async () => {
+      saveCache([movie("m1", "Film One"), ...listed]);
+      const head = async (url: string) => (url.includes("/m1/") || url.includes("/o2/") ? 404 : 200);
+      await runBuild(paths, deps({ scrape: async () => [listed[0]], head }));
+      expect(catalog().map((t) => t.mxId).sort()).toEqual(["s2", "s3"]);
+      expect(catalog().find((t) => t.mxId === "s3")?.episodes?.map((e) => e.mxId)).toEqual(["o1", "o3"]);
+    });
+
+    it("clears the mark when MX lists the title again", async () => {
+      saveCache([{ ...movie("m1", "Film One"), offlineSince: "2026-10-01" }, ...listed]);
+      await runBuild(paths, deps({ scrape: async (cache) => cache }));
+      expect(catalog().find((t) => t.mxId === "m1")?.offlineSince).toBeUndefined();
+    });
+
+    it("keeps nothing back for a partial (MUFT_LIMIT) scrape", async () => {
+      saveCache([movie("m1", "Film One"), ...listed]);
+      await runBuild(paths, deps({ scrape: async () => listed, keepOffline: false }));
+      expect(catalog().map((t) => t.mxId)).not.toContain("m1");
+    });
+
+    it("still refuses a scrape that shrank sharply, before adding offline titles back", async () => {
+      saveCache([movie("m1", "Film One"), ...listed]);
+      const previous = { status: { films: 1, series: 2, ready: 3 }, streamIndex: {} };
+      await expect(runBuild(paths, deps({ scrape: async () => [listed[0]], fetchPrevious: async () => previous }))).rejects.toThrow(/shrank/);
+    });
+  });
+
   describe("public address", () => {
     it("uses MUFT_PUBLIC_URL without a trailing slash, else none (local preview)", () => {
       expect(publicUrlFromEnv({ MUFT_PUBLIC_URL: "https://user.github.io/muft/" })).toBe("https://user.github.io/muft");

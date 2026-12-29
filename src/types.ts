@@ -41,6 +41,8 @@ export interface MxTitle {
   fingerprint?: string;
   /** Series only: when its episodes were last fetched (ISO time). */
   scrapedAt?: string;
+  /** Set while MX has taken the title offline but its CDN files still play: the day it went (YYYY-MM-DD). */
+  offlineSince?: string;
 }
 
 /** A TMDB title considered as a match for an MX title. */

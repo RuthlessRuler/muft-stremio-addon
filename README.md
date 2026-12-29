@@ -27,6 +27,7 @@ The install page also has a searchable list of every title on MX Player's free c
   - Autoplay keeps the same language version **and** quality for the next episode (`bingeGroup`).
 - **English subtitles** where MX has them (most titles).
 - DRM-protected titles (MX's paid tier) are left out: they can't play outside MX's apps.
+- **Titles MX takes offline stay** as long as their video still plays from MX's CDN. Each weekly build checks them again and drops any that stop playing (for series, episode by episode).
 
 ## How it works
 
@@ -49,7 +50,7 @@ Player
   stream list  →  q/ playlist (GitHub Pages)  →  video segments (MX Player's CDN)
 ```
 
-1. **Scrape** (`src/mx/`): every free film and series, every season and episode, and each video's own HLS master playlist. Unchanged shows and playlists are reused from `data/catalog.json`, so a weekly build only reads what's new.
+1. **Scrape** (`src/mx/`): every free film and series, every season and episode, and each video's own HLS master playlist. Unchanged shows and playlists are reused from `data/catalog.json`, so a weekly build only reads what's new. Titles from the last build that MX no longer lists are kept, marked `offlineSince`, while their playlists still answer on the CDN; the shrink guard counts only what MX lists, so a scrape cut short still fails.
 2. **Match** (`src/match/`, `src/sources/`): a title is mapped only with evidence. That means a JustWatch link to the same MX page, or a TMDB candidate whose director, lead cast, year and runtime agree; renamed dubs are found through the director's and leads' filmographies. Ambiguous or unproven titles go to a review report instead of being guessed. A wrong mapping is worse than a missing one.
 3. **Episodes** (`src/match/episodes.ts`): MX's season/episode numbers are mapped onto TMDB's, by sequence, by absolute order when seasons are split differently, or season by season when only some line up.
 4. **Render** (`src/render.ts`, `src/publish/`): one stream file per film/episode, under both its IMDb and TMDB id; one single-quality playlist per video and quality; the install page data. About 80,000 small files. Stream files are named exactly as Stremio and Nuvio request them (`tt…:1:2.json`, `tmdb:123.json`), so the static host needs no rewrites; a title Muft doesn't have gets a 404, which the apps treat as "no streams". The deploy workflow runs this step from the committed `data/`.
